@@ -1,0 +1,25 @@
+canonical_identifier: bkk:krp/KR5a0003/HFL/v1/juan/0
+seq: 0
+front:
+  text: 元始說先天道德經註解序洪三
+  hash: sha256:11be0a1ef901539be1dc1c1a1001379abd5e2dfafd796052393d4feeb8271d51
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR5a0003_HFL_000-001a, image: hfl/0013/0013-090.png}
+body:
+  text: 此經故宋息齋先生李君嘉謀隨章爲之解板行西蜀蓋有年數至寳祐間天飴子謝公圖南爲序而傳則蜀本巳不存矣初公官游嶺表即蒐訪是經乃得於方外一蜀士之手猶獲至寳比來西浙袖以見觀文殿大學士可齋李公曾伯即慨然爲授之嘉興道士李君可乆募工鋟梓以傳又得所謂八威龍文亦出先天向異人所授者併刻之以爲世之全書時觀文公提舉洞霄宫亦爲序大抵率循謝公所序指爲道經之敷落五篇謂其成文敷布於碧落之中非人所能爲者然二公當時惜皆承訛而踵誤耳令接元始安鎮敷落五篇眞符與文皆者吾徒相傳所爲符篆繇隨炁以結成者一爲明炁二爲太丹三爲黄眞四爲素威五爲玄精如是而巳此元始所說妙元神眞道五篇篇各有章章章爲言合爲五千與吾老子道德五千並傳于世殊於敷落無所渉也吳郡癸復道人雷所張善淵因獲其本謹復募縁鋟梓以傳輙贅辭經題之次者惟以喻開卷之未喻者知非爲敷落篇云
+  hash: sha256:fc05cede40f25131c459d04f7090ce80081fc52335970c89839dc19dbdff1129
+metadata:
+  title: 元始說先天道德經註解
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+  date: '2015-08-28 23:33:56.670875'
+  source:
+    repository: kanripo
+    path: KR5a0003/KR5a0003_000.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+hash: sha256:c81b9116ec8ce72eec9f1bbb0610f01cae499562965ac333518e3f3a69e736f8

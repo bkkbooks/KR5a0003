@@ -1,0 +1,25 @@
+canonical_identifier: bkk:krp/KR5a0003/CK-KZ/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 元始說先天道德經註解序此經故宋息齋先生李君嘉謀隨章爲之解板行西蜀蓋有年數至寶祐間天飴子謝公圖南爲序而傳則蜀本已不存矣初公宦游嶺表卽蒐訪是經乃得於方外一蜀士之手猶獲至寶比來西浙袖以見觀文殿大學士可齋李公曾伯卽慨然爲授之嘉興道士李君可久募工鋟梓以傳又得所謂八威龍文亦出先天向異人所授者併刻之以爲世之全書時觀文公提舉洞霄宮亦爲序大抵率循謝公所序指爲道經之敷落五篇謂其成文敷布於碧落之中非人所能爲者然二公當時惜皆承訛而踵誤耳今按元始天尊安鎭敷落五篇眞符與文皆若吾徒相傳所爲符篆繇隨炁以結成者一爲明炁二爲太丹三爲黃眞四爲素威五爲玄精如是而已此元始所說妙元神眞道五篇篇各有章章章爲言合爲五千與吾老子道德五千並傳于世殊於敷落無所渉也吳郡癸復道人雷所張善淵因獲其本謹復募緣鋟梓以傳輙贅辭經題之次者惟以喻開卷之未喻者知非爲敷落篇云
+  hash: sha256:e0b7a8ee70771735ea4053c56940e244e1631618ae076015642452a64d102657
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR5a0003_CK-KZ_01p001a, image: JY005/CK-KZ_JY005_01p001a.png}
+metadata:
+  title: 元始說先天道德經註解
+  edition:
+    short: CK-KZ
+    label: 【重刊道藏輯要】
+  date: '2015-08-28 23:33:56.670875'
+  source:
+    repository: kanripo
+    path: KR5a0003/KR5a0003_000.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+hash: sha256:ae4d806616b2e62b3c33c8b001b9ad3c0119c3b348dfae598d7f0e9f3335f724

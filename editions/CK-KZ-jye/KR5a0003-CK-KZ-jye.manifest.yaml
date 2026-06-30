@@ -1,0 +1,498 @@
+canonical_identifier: bkk:krp/KR5a0003/CK-KZ-jye/v1
+canonical_location: https://kanripo.org/bkk/KR5a0003/CK-KZ-jye/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 元始說先天道德經註解
+  date: '2015-08-28 23:33:56.670875'
+  source:
+    repository: kanripo
+    path: KR5a0003
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: CK-KZ-jye
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0003_000-CK-KZ-jye.yaml, hash: 'sha256:3dd92b85f9a1e4ba4062058315b82d98549bde02f0d07a34bd559ec16eac3bdd'}
+  - {seq: 1, filename: KR5a0003_001-CK-KZ-jye.yaml, hash: 'sha256:0f753bfa293bf244b63fb285add6a3d7c3f3e4c97b7d570be0ae5ac8fc67010c'}
+  - {seq: 2, filename: KR5a0003_002-CK-KZ-jye.yaml, hash: 'sha256:574900890898d6056b52480703a39271543a35ca84c7f2cd0416d4d73ab8ff2d'}
+  - {seq: 3, filename: KR5a0003_003-CK-KZ-jye.yaml, hash: 'sha256:3fa775c436a160ca5457e503ca36f31b1f603f1f656d20ded6babcb84c4161ee'}
+  - {seq: 4, filename: KR5a0003_004-CK-KZ-jye.yaml, hash: 'sha256:d16ec5b20d0f796609197be07198d2a80249dc531e90c60ddbe1546c552f603b'}
+  - {seq: 5, filename: KR5a0003_005-CK-KZ-jye.yaml, hash: 'sha256:7c7cc8f283706091b01c0981fbb9a417f2a88b052242865fe45eb224c6c7a031'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0003_000-CK-KZ-jye.markers.yaml, hash: 'sha256:b4929f6f8b28317926e0f0ecffb2cf71d9f18a0cc01d69caae111fb156ce432a'}
+  - {seq: 1, role: markers, filename: assets/KR5a0003_001-CK-KZ-jye.markers.yaml, hash: 'sha256:bb17417ce011288e7b8560901e8726727f8f556bdeb575d43d69360e61cb5847'}
+  - {seq: 2, role: markers, filename: assets/KR5a0003_002-CK-KZ-jye.markers.yaml, hash: 'sha256:79b50376dc58c7f317e0abb2e3ce441a89aa521a07d412fc0778cc6433032092'}
+  - {seq: 3, role: markers, filename: assets/KR5a0003_003-CK-KZ-jye.markers.yaml, hash: 'sha256:5903427cc81156e193e3e483f8ef9a10de7dc4eea1209d2cae347bfa1efa4c27'}
+  - {seq: 4, role: markers, filename: assets/KR5a0003_004-CK-KZ-jye.markers.yaml, hash: 'sha256:9b6882c7a660364d02d4a772237c31ed1c237eef9ef2b8f77a3a05cff8b01322'}
+  - {seq: 5, role: markers, filename: assets/KR5a0003_005-CK-KZ-jye.markers.yaml, hash: 'sha256:a3a105f8cd605bf84f0f294c73bd19343909132f09e0e0c29a891d3f8851c510'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0003_CK-KZ-jye_000-h1
+    span:
+    - body
+    - 0
+    - 345
+  label: 元始說先天道德經註解序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR5a0003_CK-KZ-jye_001-h2
+    span:
+    - body
+    - 0
+    - 855
+  label: 第一章二百二十言
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR5a0003_CK-KZ-jye_001-h3
+    span:
+    - body
+    - 855
+    - 1567
+  label: 第二章一百四十六言
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR5a0003_CK-KZ-jye_001-h4
+    span:
+    - body
+    - 1567
+    - 2468
+  label: 第三章一百六言
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR5a0003_CK-KZ-jye_001-h5
+    span:
+    - body
+    - 2468
+    - 2710
+  label: 第四章六十四言
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR5a0003_CK-KZ-jye_001-h6
+    span:
+    - body
+    - 2710
+    - 2994
+  label: 第五章九十八言
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR5a0003_CK-KZ-jye_001-h7
+    span:
+    - body
+    - 2994
+    - 3710
+  label: 第六章一百六十言
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR5a0003_CK-KZ-jye_001-h8
+    span:
+    - body
+    - 3710
+    - 4160
+  label: 第七章一百二十言
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR5a0003_CK-KZ-jye_001-h9
+    span:
+    - body
+    - 4160
+    - 4279
+  label: 第八章四十四言
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR5a0003_CK-KZ-jye_001-h10
+    span:
+    - body
+    - 4279
+    - 4449
+  label: 第九章四十二言
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0003_CK-KZ-jye_002-h2
+    span:
+    - body
+    - 0
+    - 576
+  label: 第一章一百五十九言
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0003_CK-KZ-jye_002-h3
+    span:
+    - body
+    - 576
+    - 1372
+  label: 第二章一百十四言
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0003_CK-KZ-jye_002-h4
+    span:
+    - body
+    - 1372
+    - 1905
+  label: 第三章一百言
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0003_CK-KZ-jye_002-h5
+    span:
+    - body
+    - 1905
+    - 2397
+  label: 第四章一百二十六言
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0003_CK-KZ-jye_002-h6
+    span:
+    - body
+    - 2397
+    - 3334
+  label: 第五章一百六十六言
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0003_CK-KZ-jye_002-h7
+    span:
+    - body
+    - 3334
+    - 3846
+  label: 第六章一百四十八言
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0003_CK-KZ-jye_002-h8
+    span:
+    - body
+    - 3846
+    - 3924
+  label: 第七章二十言
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0003_CK-KZ-jye_002-h9
+    span:
+    - body
+    - 3924
+    - 4279
+  label: 第八章一百五十言
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR5a0003_CK-KZ-jye_002-h10
+    span:
+    - body
+    - 4279
+    - 4346
+  label: 第九章一十六言
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR5a0003_CK-KZ-jye_003-h2
+    span:
+    - body
+    - 0
+    - 840
+  label: 第一章二百五十二言
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR5a0003_CK-KZ-jye_003-h3
+    span:
+    - body
+    - 840
+    - 1113
+  label: 第二章三十三言
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR5a0003_CK-KZ-jye_003-h4
+    span:
+    - body
+    - 1113
+    - 1383
+  label: 第三章一百二言
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR5a0003_CK-KZ-jye_003-h5
+    span:
+    - body
+    - 1383
+    - 1458
+  label: 第四章八言
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR5a0003_CK-KZ-jye_003-h6
+    span:
+    - body
+    - 1458
+    - 1988
+  label: 第五章一百四十四言
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR5a0003_CK-KZ-jye_003-h7
+    span:
+    - body
+    - 1988
+    - 3088
+  label: 第六章一百三十四言
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR5a0003_CK-KZ-jye_003-h8
+    span:
+    - body
+    - 3088
+    - 3567
+  label: 第七章一百五十言
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR5a0003_CK-KZ-jye_003-h9
+    span:
+    - body
+    - 3567
+    - 3879
+  label: 第八章一百八言¶<md:KR5a0003_HFL_003-013b>
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR5a0003_CK-KZ-jye_003-h10
+    span:
+    - body
+    - 3879
+    - 4188
+  label: 第九章六十九言
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR5a0003_CK-KZ-jye_004-h2
+    span:
+    - body
+    - 0
+    - 166
+  label: 第一章四十四言
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR5a0003_CK-KZ-jye_004-h3
+    span:
+    - body
+    - 166
+    - 950
+  label: 第二章一百一十一言
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR5a0003_CK-KZ-jye_004-h4
+    span:
+    - body
+    - 950
+    - 1144
+  label: 第三章五十二言
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR5a0003_CK-KZ-jye_004-h5
+    span:
+    - body
+    - 1144
+    - 1833
+  label: 第四章一百四十二言
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR5a0003_CK-KZ-jye_004-h6
+    span:
+    - body
+    - 1833
+    - 1943
+  label: 第五章十五言
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR5a0003_CK-KZ-jye_004-h7
+    span:
+    - body
+    - 1943
+    - 2538
+  label: 第六章一百一十五言
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR5a0003_CK-KZ-jye_004-h8
+    span:
+    - body
+    - 2538
+    - 3249
+  label: 第七章一百五十三言
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR5a0003_CK-KZ-jye_004-h9
+    span:
+    - body
+    - 3249
+    - 4057
+  label: 第八章二百一十八言
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR5a0003_CK-KZ-jye_004-h10
+    span:
+    - body
+    - 4057
+    - 4600
+  label: 第九章一百五十言
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR5a0003_CK-KZ-jye_005-h2
+    span:
+    - body
+    - 0
+    - 1025
+  label: 第一章一百九十七言
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR5a0003_CK-KZ-jye_005-h3
+    span:
+    - body
+    - 1025
+    - 1307
+  label: 第二章六十四言
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR5a0003_CK-KZ-jye_005-h4
+    span:
+    - body
+    - 1307
+    - 1414
+  label: 第三章三十三言
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR5a0003_CK-KZ-jye_005-h5
+    span:
+    - body
+    - 1414
+    - 1495
+  label: 第四章十七言
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR5a0003_CK-KZ-jye_005-h6
+    span:
+    - body
+    - 1495
+    - 2322
+  label: 第五章二百十言
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR5a0003_CK-KZ-jye_005-h7
+    span:
+    - body
+    - 2322
+    - 2921
+  label: 第六章一百五十九言
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR5a0003_CK-KZ-jye_005-h8
+    span:
+    - body
+    - 2921
+    - 3655
+  label: 第七章一百十四言
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR5a0003_CK-KZ-jye_005-h9
+    span:
+    - body
+    - 3655
+    - 3851
+  label: 第八章三十三言
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR5a0003_CK-KZ-jye_005-h10
+    span:
+    - body
+    - 3851
+    - 4564
+  label: 第九章一百七十三言
+  type: section
+  level: 2
+hash: sha256:dda464609b1e5ba3d677e9308c1f87c45d9fb6dae6d465a6c13acc5b40c4bfa5
